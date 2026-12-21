@@ -1,4 +1,4 @@
-# Benarji Babu — Advanced Developer Portfolio
+# Jogesh Babu Munagapati — Advanced Developer Portfolio
 
 ## Run
 1. Extract the ZIP.
@@ -11,7 +11,7 @@ The portfolio now uses separate navigation pages: `about.html`, `skills.html`, `
 A local server is recommended because browser microphone and speech features require a secure context (`localhost` is supported).
 
 ## Advanced features
-- Original preferred avatar portrait retained, with animated perspective presentation.
+- Jogesh's supplied portrait is used on the home page.
 - Three.js ambient 3D particle field and rotating orbit geometry (requires internet for the Three.js CDN).
 - Responsive dark portfolio with sections for profile, skills, internships, projects, education, certifications, résumé, and contact.
 - Voice recognition and speech output where supported by the browser.
